@@ -389,7 +389,10 @@ This project is for educational and informational purposes only. It should not b
 
 ---
 
+📧 Contact
+GitHub: [yourusername](https://github.com/infogautammanish)
 
+LinkedIn: [Your Name](https://www.linkedin.com/in/manish-kumar-49117b23a/)
 
 ## 🙏 Acknowledgments
 
