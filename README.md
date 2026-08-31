@@ -394,6 +394,9 @@ GitHub: [Manish Kumar](https://github.com/infogautammanish)
 
 LinkedIn: [Manish Kumar](https://www.linkedin.com/in/manish-kumar-49117b23a/)
 
+
+streamlit: [Manish Kumar]https://nvidia-stocks-data-2025.streamlit.app/
+
 ## 🙏 Acknowledgments
 
 - NVIDIA for being an incredible company
